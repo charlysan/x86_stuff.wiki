@@ -1,6 +1,5 @@
 ## Table of contents
 
-- [Table of contents](#table-of-contents)
 - [Introduction](#introduction)
 - [Hardware used](#hardware-used)
 - [Requirements](#requirements)
@@ -17,7 +16,7 @@
 
 ## Introduction
 
-This guide will try to show the whole process of emulating a hard disk over serial port using [XTIDE Universal BIOS](https://www.xtideuniversalbios.org/) and ISA network card with boot ROM. The emulated thisk will then be used to boot a PC XT clone, but same principle can be used for other PC XT/AT variants.
+This guide will try to show the whole process of emulating a hard disk over serial port using [XTIDE Universal BIOS](https://www.xtideuniversalbios.org/) and ISA network card with boot ROM. The emulated disk will then be used to boot a PC XT clone, but same principle can be used for other PC XT/AT variants.
 
 The idea will be to use an emulator (PCem) to create a virtual disk and install DOS along with other software, and then we should be able to mount that disk image using XTIDE and a serial server in the real hardware.
 
@@ -27,7 +26,7 @@ The idea will be to use an emulator (PCem) to create a virtual disk and install 
 - Winbond W83757F Multi I/O ISA card
 - Intel EtherExpress PB305898-002 8/16-Bit ISA network card
 - 28C64 8KB ROM (AT28C64B)
-- Raspberi Pi
+- Raspbery Pi
 - USB to Serial TTL 
 - TTL to RS232 adapter 
 - GQ-4x4 EEPROM programmer 
