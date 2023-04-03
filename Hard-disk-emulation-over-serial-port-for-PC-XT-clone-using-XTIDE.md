@@ -1,3 +1,20 @@
+## Table of contents
+
+- [Table of contents](#table-of-contents)
+- [Introduction](#introduction)
+- [Hardware used](#hardware-used)
+- [Requirements](#requirements)
+- [Getting started with PCem](#getting-started-with-pcem)
+  - [Dump BIOS ROM](#dump-bios-rom)
+  - [Setup PCem](#setup-pcem)
+  - [Mount disk image in host](#mount-disk-image-in-host)
+- [Configure XTIDE BIOS ROM](#configure-xtide-bios-rom)
+- [Burn XTIDE ROM](#burn-xtide-rom)
+- [Configure network card for BOOT ROM](#configure-network-card-for-boot-rom)
+- [Setup Serial Server](#setup-serial-server)
+- [Final notes](#final-notes)
+
+
 ## Introduction
 
 This guide will try to show the whole process of emulating a hard disk over serial port using [XTIDE Universal BIOS](https://www.xtideuniversalbios.org/) and ISA network card with boot ROM. The emulated thisk will then be used to boot a PC XT clone, but same principle can be used for other PC XT/AT variants.
