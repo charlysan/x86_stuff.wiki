@@ -39,6 +39,8 @@ The idea will be to use an emulator (PCem) to create a virtual disk and install 
   - Juko XT ROM
   - XTIDE ROM
 - EtherExpress [SofSet2](https://www.ardent-tool.com/NIC/Intel_etherexpressmc.html) DOS configuration and diagnostic utility
+- [XTIDE Universal BIOS](https://www.xtideuniversalbios.org/)
+- [Serial Server Linux Port](https://github.com/FozzTexx/xtideuniversalbios)
 - MS-DOS 3.30 (or above) image disks
   
 ## Getting started with PCem
@@ -56,7 +58,7 @@ This should be straightforward, just grab the ROM from you board and read it usi
 </p>
 
 
-You can download my BIOS dump [here]().
+You can download my BIOS dump [here](https://github.com/charlysan/x86_stuff/blob/main/xtide/roms/juko_baby_xt_bxm_12.bin).
 
 Copy your dump to the jukoxt rom path (`~/Library/Application Support/PCem/roms/jukopc/000o001.bin` for MacOS).
 
