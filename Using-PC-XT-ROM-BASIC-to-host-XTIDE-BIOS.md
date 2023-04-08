@@ -151,6 +151,17 @@ And we can replace `0xF4` with `0xFE`:
   <img width="80%" src="./rom_basic/patch_end_addr.png">
 </p>
 
+If you want to do this from the shell instead, you can use `dd`:
+
+```
+printf '\xFE' | \
+dd \
+conv=notrunc \
+of=juko_baby_xt_bxm_12_patched.bin  \
+bs=1 \
+seek=$((0x3fe))
+```
+
 Great. Now let's boot the machine and see what we get:
 
 <p align="center">
