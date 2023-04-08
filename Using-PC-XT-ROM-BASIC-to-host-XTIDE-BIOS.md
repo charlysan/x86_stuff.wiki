@@ -234,7 +234,7 @@ For `27c256` just burn the 8K image and fill the rest with zeros.
 
 ## Test patched BIOS and XTIDE in real hardware
 
-Remove any ISA with boot ROM and insert `27c256` ROM into Cassette BASIC ROM socket along with `27c64` BIOS ROM. The machine should boot into XTIDE, and you can use `debug` DOS tool to check that is in the expected memory address:
+Remove any ISA with boot ROM and insert `27c256` ROM into Cassette BASIC ROM socket along with `27c64` BIOS ROM. The machine should boot into XTIDE, and you can use `debug` DOS tool to check that the code is in the expected memory address:
 
 <p align="center">
   <img width="80%" src="./rom_basic/debug_juko.png">
