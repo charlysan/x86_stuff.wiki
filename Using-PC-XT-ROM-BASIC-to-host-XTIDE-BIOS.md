@@ -1,5 +1,20 @@
 Using PC XT ROM BASIC to host XTIDE BIOS (the hard way)
 
+## Table of contents
+- [Introduction](#introduction)
+- [Hardware used](#hardware-used)
+- [Booting Cassette BASIC from the emulator](#booting-cassette-basic-from-the-emulator)
+  - [Replacing BASIC ROM with XTIDE](#replacing-basic-rom-with-xtide)
+  - [Replacing Generic XT BIOS with GlaBIOS](#replacing-generic-xt-bios-with-glabios)
+  - [Replacing Generic XT BIOS with original Juko XT BIOS](#replacing-generic-xt-bios-with-original-juko-xt-bios)
+- [Reverse engineering Juko XT BIOS](#reverse-engineering-juko-xt-bios)
+  - [Disassembling Juko BIOS ROM image](#disassembling-juko-bios-rom-image)
+  - [Patching Juko BIOS ROM image](#patching-juko-bios-rom-image)
+  - [Recalculate checksum](#recalculate-checksum)
+- [Burn patched BIOS and XTIDE](#burn-patched-bios-and-xtide)
+- [Test patched BIOS and XTIDE in real hardware](#test-patched-bios-and-xtide-in-real-hardware)
+
+
 ## Introduction
 
 Original IBM PC 5150 included a built-in version of BASIC interpreter, also referred to as Cassette BASIC, as part of the 40 KB total ROM. This version of BASIC was 32KB, and it was installed in a second ROM socket:
@@ -115,7 +130,7 @@ cat juko0.asm | grep aa55 -A 10 -B 10
 ```
 
 <p align="center">
-  <img width="80%" src="./rom_basic/juko_disasm.png">
+  <img width="60%" src="./rom_basic/juko_disasm.png">
 </p>
 
 ### Patching Juko BIOS ROM image
@@ -151,7 +166,7 @@ Going back to "IBM Technical Reference", we can see the checksum routine:
 This is quite straightforward, it is an 8bit sum of each byte within 8K ROM; and the sum must be zero. Last byte of the ROM is used to adjust the checksum, so what we can do is set that last byte to `0x00`:
 
 <p align="center">
-  <img width="80%" src="./rom_basic/patch_last_byte_org.png">
+  <img width="80%" src="./rom_basic/patch_last_byte_new.png">
 </p>
 
 and calculate the 8bit sum using a simple python script:
