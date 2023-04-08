@@ -126,12 +126,16 @@ ndisasm -b 16 -o 0 juko_baby_xt_bxm_12.bin > juko.asm
 And search for magic word:
 
 ```
-cat juko0.asm | grep aa55 -A 10 -B 10
+cat juko.asm | grep aa55 -A 10 -B 10
 ```
 
 <p align="center">
   <img width="60%" src="./rom_basic/juko_disasm.png">
 </p>
+
+First match is the one we are looking for. The routine checks for ROM starting with magic word `0xaa55`, from `0xC800` and `0xF400`.
+
+To achieve our goal, we just need to change the `0xF400` to `0xFE00`.
 
 ### Patching Juko BIOS ROM image
 
