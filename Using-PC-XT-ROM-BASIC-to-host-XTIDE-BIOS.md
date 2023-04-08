@@ -166,7 +166,7 @@ Going back to "IBM Technical Reference", we can see the checksum routine:
 This is quite straightforward, it is an 8bit sum of each byte within 8K ROM; and the sum must be zero. Last byte of the ROM is used to adjust the checksum, so what we can do is set that last byte to `0x00`:
 
 <p align="center">
-  <img width="80%" src="./rom_basic/patch_last_byte_new.png">
+  <img width="80%" src="./rom_basic/patch_last_byte_org.png">
 </p>
 
 and calculate the 8bit sum using a simple python script:
@@ -203,7 +203,7 @@ And to calculate the value needed to get zero we can do:
 So, we need to set last byte to `0x01`:
 
 <p align="center">
-  <img width="80%" src="./rom_basic/patch_last_byte_org.png">
+  <img width="80%" src="./rom_basic/patch_last_byte_new.png">
 </p>
 
 We save the file and restart the machine:
