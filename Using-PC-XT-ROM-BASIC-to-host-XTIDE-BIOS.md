@@ -37,7 +37,7 @@ But there is a problem with this: original XT BIOS will not try to look for Opti
 However, I'll take a different, and much more fun, approach by reverse engineering the original Turbo XT BIOS and extend the memory search range for Option ROMs.
 
 ## Hardware used
-- JUKO BABY XT BXM/12 Motherboard
+- JUKO XT Motherboard
 - NEC V20 CPU (D70108C-8)
 - Winbond W83757F Multi I/O ISA card
 - 27c256 32KB ROM (INTEL D27256)

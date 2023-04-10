@@ -21,7 +21,7 @@ This guide will try to show the whole process of emulating a hard disk over seri
 The idea will be to use an emulator (PCem) to create a virtual disk and install DOS along with other software, and then we should be able to mount that disk image using XTIDE and a serial server on the real hardware.
 
 ## Hardware used
-- JUKO BABY XT BXM/12 Motherboard
+- JUKO XT Motherboard
 - NEC V20 CPU (D70108C-8)
 - Winbond W83757F Multi I/O ISA card
 - Intel EtherExpress PB305898-002 8/16-Bit ISA network card
