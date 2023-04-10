@@ -76,7 +76,7 @@ That's a good start, as it means that PCem is successfully loading ROM BASIC for
 
 Now copy [XTIDE image](https://github.com/BaRRaKudaRain/PCem-ROMs/blob/master/xtide/ide_xt.bin) to `./roms/genxt/` and replace `ibm-basic-1.10.rom`
 
-And after reboot, and key some pressed, you will get a blank screen. This is because this generic BIOS cannot boot from ROM BASIC.
+And after reboot, and press some key, you will get a blank screen. This is because this generic BIOS cannot boot from ROM BASIC.
 
 ### Replacing Generic XT BIOS with GlaBIOS
 
@@ -135,7 +135,7 @@ cat juko.asm | grep aa55 -A 10 -B 10
 
 First match is the one we are looking for. The routine checks for ROM starting with magic word `0xaa55`, from `0xC800` and `0xF400`.
 
-To achieve our goal, we just need to change the `0xF400` to `0xFE00`.
+To achieve our goal we just need to change `0xF400` to `0xFE00`.
 
 ### Patching Juko BIOS ROM image
 
