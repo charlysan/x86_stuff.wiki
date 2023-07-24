@@ -1,7 +1,6 @@
 Capturing MDA/Hercules video using a logic analyzer
 
 ## Table of contents
-- [Table of contents](#table-of-contents)
 - [Introduction](#introduction)
 - [Hardware used](#hardware-used)
 - [Getting started](#getting-started)
