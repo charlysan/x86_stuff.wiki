@@ -22,7 +22,7 @@ Capturing MDA/Hercules video using a logic analyzer
     - [Modifying pixel size](#modifying-pixel-size)
   - [Colors](#colors)
 - [Next steps](#next-steps)
-- [Final notes](#final-notes)
+- [Source code and examples](#source-code-and-examples)
 - [Gallery](#gallery)
 
 
@@ -438,7 +438,7 @@ Changing colors can be accomplished by just setting different RGB values:
 In a future experiment I might try to capture "real time" video. [sigrok-cli](https://sigrok.org/wiki/Sigrok-cli) could be a good candidate for capturing logic data, and a different format and approach must be used to reduce lag.
 
 
-## Final notes
+## Source code and examples
 
 Python script can be found [here](https://github.com/charlysan/x86_stuff/blob/main/lavct/lavct.py). I also included `.csv` example files in [this folder](https://github.com/charlysan/x86_stuff/tree/main/lavct/captures).
 
