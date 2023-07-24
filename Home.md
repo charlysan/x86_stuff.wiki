@@ -9,4 +9,4 @@
 - [Reverse engineering Juko XT BIOS
 ](https://github.com/charlysan/x86_stuff/wiki/Using-PC-XT-ROM-BASIC-to-host-XTIDE-BIOS#reverse-engineering-juko-xt-bios)
 
-- [](https://github.com/charlysan/x86_stuff/wiki/Hard-disk-emulation-over-serial-port-for-PC-XT-clone-using-XTIDE)
+- [Capturing MDA/Hercules video using a logic analyzer](https://github.com/charlysan/x86_stuff/wiki/Capturing-monochrome-video-using-logic-analyzer)

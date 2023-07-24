@@ -1,5 +1,30 @@
 Capturing MDA/Hercules video using a logic analyzer
 
+## Table of contents
+- [Introduction](#introduction)
+- [Hardware used](#hardware-used)
+- [Getting started](#getting-started)
+  - [First capture](#first-capture)
+- [Understanding the signals](#understanding-the-signals)
+  - [Horizontal Sync](#horizontal-sync)
+  - [Vertical Sync](#vertical-sync)
+  - [Video and Intensity signals](#video-and-intensity-signals)
+- [Generating a screen frame from logic data](#generating-a-screen-frame-from-logic-data)
+  - [Exporting logic data](#exporting-logic-data)
+  - [Parse csv file](#parse-csv-file)
+  - [Refresh screen frame logic](#refresh-screen-frame-logic)
+  - [First attempt to generate an image](#first-attempt-to-generate-an-image)
+- [Improving the results](#improving-the-results)
+  - [Vertical line patterns as source](#vertical-line-patterns-as-source)
+  - [Adding back porch](#adding-back-porch)
+  - [Aspect ratio and scanlines emulation](#aspect-ratio-and-scanlines-emulation)
+    - [Scanlines emulation](#scanlines-emulation)
+    - [Modifying pixel size](#modifying-pixel-size)
+  - [Colors](#colors)
+- [Next steps](#next-steps)
+- [Gallery](#gallery)
+
+
 ## Introduction
 
 The purpose of this guide is to understand how MDA/Hercules video signal works. I will try to capture monochrome TTL video signals coming from an Hercules Graphics Card, using a cheap 8-channels 24 MHz logic analyzer.
